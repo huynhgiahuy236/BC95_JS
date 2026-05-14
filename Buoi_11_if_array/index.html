@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+
+<body class="bg-gray-300 p-6 ">
+    <div class="mx-auto max-w-3xl bg-white rounded-lg p-6">
+        <h1 class="text-center text-green-400 font-bold text-2xl mb-4">Dom Exercise</h1>
+        <!-- Bai 1: getElementById + innerText -->
+        <div class="bg-blue-200 rounded-lg">
+            <h2 class="font-bold text-red-400 mb-2 text-center">Bai 1: getElementById + innerText</h2>
+            <p id="text-results" class="bg-gray-300 p-3 rounded-lg mb-2 text-center text-white">đây là nơi chứa text</p>
+            <button class="bg-orange-400 mx-auto text-white py-3 px-5 max-w -full" id="btn-results">Click</button>
+        </div>
+        <!-- Bai2: gia lap flow login -->
+        <div class="mt-5 bg-gray-300 rounded-lg p-5">
+            <div class="mt-2">
+                <label for="block text-sm font-medium mb-1">Username: </label>
+                <input type="text" name="" id="username" placeholder="Username:"
+                    class="w-full border border-gray-600 rounded p-3">
+                <!-- the p de hien thi loi -->
+                <p class="hidden bg-red-200 text-white p-3 rounded-lg mt-1 "></p>
+            </div>
+            <div class=" mt-2">
+                <label for="block text-sm font-medium mb-1">Password: </label>
+                <input type="password" name="" id="password" placeholder="Password:"
+                    class="w-full border border-gray-600 rounded p-3">
+                <!-- the p de hien thi loi  -->
+                <p id="results" class=" bg-red-200 text-white p-3 rounded-lg mt-1 "></p>
+            </div>
+            <button class="cursor-pointer py-2 px-3 bg-blue-500 text-white rounded-lg mt-2" id="btn-login">Log
+                in</button>
+        </div>
+        <!-- Bai3 tinh chu vien dien tich cho hinh chu nhat -->
+        <div class="mt-5 bg-gray-300 rounded-lg p-5">
+            <div class="mt-2">
+                <label for="block text-sm font-medium mb-1">Chieu Dai: </label>
+                <input type="text" name="" id="width" placeholder="Chieu Dai:"
+                    class="w-full border border-gray-600 rounded p-3">
+                <!-- the p de hien thi loi -->
+                <p class="hidden bg-red-200 text-white p-3 rounded-lg mt-1 "></p>
+            </div>
+            <div class=" mt-2">
+                <label for="block text-sm font-medium mb-1">Chieu Rong: </label>
+                <input type="text" name="" id="height" placeholder="Chieu Rong:"
+                    class="w-full border border-gray-600 rounded p-3">
+                <!-- the p de hien thi loi -->
+                <p id="results_hcn" class=" bg-red-200 text-white p-3 rounded-lg mt-1 "></p>
+            </div>
+            <button class="cursor-pointer py-2 px-3 bg-blue-500 text-white rounded-lg mt-2 " id="btn-cacu">Log
+                in</button>
+        </div>
+        <!-- Bai4: -->
+        <div class="mt-5 bg-gray-300 rounded-lg p-5">
+
+            <div class=" mt-2">
+                <label for="block text-sm font-medium mb-1">So ban can nhap:</label>
+                <input type="text" name="" id="so" placeholder="So thu hai:"
+                    class="w-full border border-gray-600 rounded p-3">
+                <!-- the p de hien thi loi -->
+                <p id="results_math" class=" bg-red-200 text-white p-3 rounded-lg mt-1 "></p>
+            </div>
+            <button class="cursor-pointer py-2 px-3 bg-blue-500 text-white rounded-lg mt-2" id="btn-math">Log
+                in</button>
+        </div>
+
+    </div>
+    <!-- thu tu import file js
+     - nhung file js o cuoi se duoc uu tien hon -->
+    <script src="./js/main.js"></script>
+    <script src="./js/bai2.js"></script>
+    <script src="./js/if_else.js"></script>
+    <script src="./js/array_loop.js"></script>
+
+</body>
+
+</html>
